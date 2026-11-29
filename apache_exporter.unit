@@ -1,7 +1,7 @@
 # -*- mode: conf -*-
 
 [Unit]
-Description=Prometheus exporter Apache webserver mertics.
+Description=Prometheus exporter for Apache web server metrics
 Documentation=https://github.com/Lusitaniae/apache_exporter
 After=network.target
 
